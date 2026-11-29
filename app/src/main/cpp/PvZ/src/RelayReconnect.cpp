@@ -312,6 +312,7 @@ void Update(LawnApp *app) {
                 Control(OP_CANCEL);
                 FlushSendBuffer(socket);
             }
+            app->KillChallengeScreen();
             app->DoBackToMain();
             return;
         }
