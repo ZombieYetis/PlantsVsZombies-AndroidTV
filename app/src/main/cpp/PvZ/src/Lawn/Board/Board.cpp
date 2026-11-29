@@ -2756,7 +2756,7 @@ void Board::processServerEvent(const BaseEvent *event) {
                         }
                     }
                 }
-                if (aPlant->mSeedType == SEED_LEFTPEATER) {
+                if (aPlant->mSeedType == SeedType::SEED_SPLITPEA) {
                     Reanimation *aHeadReanim = mApp->ReanimationGet(aPlant->mHeadReanimID);
                     Reanimation *aBodyReanim = mApp->ReanimationGet(aPlant->mBodyReanimID);
                     aHeadReanim->StartBlend(20);
